@@ -1,154 +1,154 @@
 [
   {
-    "id": "predictive-bearing-rul",
-    "title": "Mantenimiento predictivo en rodamientos industriales",
-    "subtitle": "Clasificación de fallas tempranas mediante espectro FFT y Gradient Boosting",
-    "category": "Híbridos",
+    "id": "identifica-tu-kiltro",
+    "title": "Identifica tu Kiltro",
+    "subtitle": "Clasificación de razas caninas en la web mediante visión por computadora",
+    "category": "Data Science & ML",
     "year": "2026",
-    "duration": "8 semanas",
+    "duration": "Proyecto personal",
     "featured": true,
-    "image": "/src/assets/images/project_bearing_vibration_1797370249587.jpg",
-    "imageAlt": "Rodamiento industrial de bolas en acero sobre superficie técnica anodizada",
-    "summary": "Pipeline completo para procesar señales de acelerómetros de alta frecuencia, extraer características espectrales de rodamientos (BPFO, BPFI, RMS, curtosis) y predecir degradación antes de la falla catastrófica.",
-    "problem": "En maquinaria rotativa, los umbrales fijos de vibración suelen disparar alertas demasiado tarde. Se buscó detectar anomalías incipientes en pista interna y externa combinando análisis mecánico de frecuencias con aprendizaje supervisado.",
+    "image": "/src/assets/images/project-1.jpg",
+    "imageAlt": "Aplicación web Identifica tu Kiltro para identificar razas de perros",
+    "summary": "Aplicación web desplegada en Streamlit que permite subir la fotografía de un perro y estimar su raza utilizando una arquitectura MobileNet.",
+    "problem": "Identificar razas o mezclas en perros de forma rápida desde el navegador suele requerir herramientas pesadas o flujos poco accesibles para usuarios finales.",
     "methodology": [
-      "Limpieza y segmentación temporal de series de vibración muestreadas a 20 kHz (dataset NASA IMS).",
-      "Transformada Rápida de Fourier (FFT) y cálculo de indicadores estadísticos: RMS, factor de cresta, asimetría y curtosis.",
-      "Entrenamiento comparativo entre Random Forest, XGBoost y regresión logística con validación cruzada temporal.",
-      "Interpretabilidad de variables con valores SHAP para correlacionar el peso de las frecuencias características."
+      "Preprocesamiento y normalización de imágenes cargadas por el usuario en Python.",
+      "Inferencia mediante modelo basado en MobileNet optimizado para tiempos de respuesta ágiles.",
+      "Construcción de interfaz interactiva en Streamlit para carga de imagen y visualización de resultados."
     ],
     "results": [
-      { "label": "F1-Score en prueba", "value": "94.2%" },
-      { "label": "Ventana de anticipación", "value": "36 h" },
-      { "label": "Falsos positivos", "value": "-41%" }
+      { "label": "Arquitectura", "value": "MobileNet" },
+      { "label": "Despliegue", "value": "Streamlit" },
+      { "label": "Modalidad", "value": "Web App" }
     ],
-    "stack": ["Python", "SciPy", "Scikit-Learn", "XGBoost", "SHAP", "Análisis FFT"],
-    "repoLabel": "Ver notebook técnico en GitHub",
+    "stack": ["Python", "MobileNet", "Streamlit", "Deep Learning"],
+    "repoLabel": "Ver aplicación / código",
     "repoUrl": "https://github.com"
   },
   {
-    "id": "thermal-surrogate-ml",
-    "title": "Modelo surrogado de transferencia térmica sobre FEA",
-    "subtitle": "Aproximación rápida de temperatura máxima en disipadores mediante redes neuronales",
+    "id": "educacion-superior-chile-mineduc",
+    "title": "Análisis de datos de educación superior en Chile",
+    "subtitle": "Estudio exploratorio sobre datasets oficiales del MINEDUC",
+    "category": "Data Science & ML",
+    "year": "2025",
+    "duration": "Proyecto final",
+    "featured": true,
+    "image": "/src/assets/images/project-4.jpg",
+    "imageAlt": "Visualización de análisis de datos de educación superior en Chile",
+    "summary": "Análisis desarrollado al concluir el Google Data Analytics Certificate sobre registros reales del Ministerio de Educación de Chile para detectar patrones y tendencias del sistema.",
+    "problem": "Los conjuntos de datos públicos de educación superior son amplios y heterogéneos, lo que dificulta extraer lecturas comparables sin un proceso previo de limpieza y estructuración.",
+    "methodology": [
+      "Auditoría, limpieza y validación de campos en datasets oficiales del MINEDUC.",
+      "Estructuración de consultas y agregaciones para comparar cohortes, instituciones y variables clave.",
+      "Síntesis visual y narrativa orientada a comunicación clara de hallazgos."
+    ],
+    "results": [
+      { "label": "Fuente", "value": "MINEDUC" },
+      { "label": "Certificación", "value": "Google DA" },
+      { "label": "Enfoque", "value": "EDA & BI" }
+    ],
+    "stack": ["SQL", "PostgreSQL", "Python", "Pandas", "Análisis de Datos"],
+    "repoLabel": "Ver análisis en GitHub",
+    "repoUrl": "https://github.com"
+  },
+  {
+    "id": "tommy-lab",
+    "title": "TommyLab",
+    "subtitle": "Laboratorio creativo de juegos y mini-apps con IA",
     "category": "Híbridos",
     "year": "2026",
-    "duration": "6 semanas",
-    "image": "/src/assets/images/project_thermal_fea_1797370250202.jpg",
-    "imageAlt": "Render técnico isométrico de disipador de aluminio con malla térmica de elementos finitos",
-    "summary": "Red neuronal multicapa entrenada con 320 simulaciones paramétricas de Ansys Steady-State Thermal para estimar caídas térmicas y resistencia convectiva en fracciones de segundo.",
-    "problem": "Explorar decenas de configuraciones de espesor de aleta, paso y velocidad de flujo en FEA requería horas de cómputo por iteración durante la fase conceptual.",
+    "duration": "Proyecto personal",
+    "image": "/src/assets/images/project-4.jpg",
+    "imageAlt": "Experimentos interactivos y juegos creados con IA en TommyLab",
+    "summary": "Espacio personal y experimental donde se prototipan juegos y aplicaciones sencillas asistidas por inteligencia artificial, pensadas originalmente para compartir con un sobrino.",
+    "problem": "Explorar el potencial lúdico y educativo de la IA generativa exige iterar rápido con interfaces simples, sin la rigidez de un producto corporativo.",
     "methodology": [
-      "Diseño de experimentos (Latin Hypercube Sampling) variando 5 parámetros geométricos y flujo de aire.",
-      "Automatización de barrido paramétrico en Ansys y exportación estructurada de resultados nodales.",
-      "Entrenamiento de perceptrón multicapa en PyTorch con regularización L2 y normalización de entradas físicas."
+      "Ideación y prototipado rápido de dinámicas interactivas y mecánicas ligeras.",
+      "Integración de asistencia con IA para acelerar assets, textos y variantes de juego.",
+      "Pruebas iterativas de usabilidad enfocadas en claridad y entretenimiento."
     ],
     "results": [
-      { "label": "Error absoluto medio", "value": "1.15 °C" },
-      { "label": "R² en validación", "value": "0.986" },
-      { "label": "Tiempo de inferencia", "value": "0.4 s" }
+      { "label": "Tipo", "value": "Lab IA" },
+      { "label": "Formato", "value": "Juegos y apps" },
+      { "label": "Estado", "value": "Activo" }
     ],
-    "stack": ["PyTorch", "Ansys Mechanical", "Pandas", "Latin Hypercube", "Matplotlib"],
-    "repoLabel": "Explorar arquitectura del modelo",
+    "stack": ["IA Generativa", "JavaScript", "Prototipado", "Web"],
+    "repoLabel": "Explorar proyecto",
     "repoUrl": "https://github.com"
   },
   {
-    "id": "aerospace-bracket-topology",
-    "title": "Optimización topológica de soporte estructural",
-    "subtitle": "Reducción de masa en aleación Al 7075-T6 manteniendo factor de seguridad",
+    "id": "proyectos-hvac-ciclo-completo",
+    "title": "Gestión y desarrollo integral de proyectos HVAC",
+    "subtitle": "Diseño, análisis, gestión y supervisión desde origen hasta puesta en marcha",
     "category": "Mecánica & CAD",
     "year": "2025",
-    "duration": "5 semanas",
-    "image": "/src/assets/images/project_cad_bracket_1797370250526.jpg",
-    "imageAlt": "Soporte estructural de aluminio optimizado topológicamente y mecanizado por CNC",
-    "summary": "Rediseño estructural de un soporte sometido a carga combinada de flexión y torsión, aplicando restricción de rigidez y verificación de manufacturabilidad para mecanizado CNC de 3 ejes.",
-    "problem": "El componente original presentaba sobredimensionamiento en zonas de baja tensión von Mises, penalizando el peso total del subensamble.",
+    "duration": "Experiencia ing.",
+    "image": "/src/assets/images/project-4.jpg",
+    "imageAlt": "Documentación y supervisión de sistemas de climatización HVAC",
+    "summary": "Participación en el ciclo completo de proyectos de climatización y ventilación (HVAC), cubriendo definición técnica, coordinación de ejecución, control en terreno y validación operativa.",
+    "problem": "Asegurar que un sistema térmico cumpla especificaciones reales exige sostener coherencia entre cálculo, planos, compras, montaje y pruebas finales.",
     "methodology": [
-      "Definición de envolvente de diseño, casos de carga críticos (4.5 kN) y condiciones de contorno en soportes.",
-      "Optimización topológica iterativa con objetivo de minimizar masa sujeta a límite de desplazamiento.",
-      "Reconstrucción paramétrica limpia en SolidWorks y verificación final no lineal con malla refinada."
+      "Levantamiento de requerimientos, análisis técnico y revisión de documentación de ingeniería.",
+      "Coordinación de hitos, proveedores y supervisión de avance durante la instalación.",
+      "Verificación de funcionamiento y cierre operativo del sistema."
     ],
     "results": [
-      { "label": "Reducción de masa", "value": "-34.0%" },
-      { "label": "Factor de seguridad", "value": "2.42" },
-      { "label": "Tensión máx. von Mises", "value": "188 MPa" }
+      { "label": "Alcance", "value": "End-to-End" },
+      { "label": "Disciplina", "value": "HVAC" },
+      { "label": "Control", "value": "Terreno" }
     ],
-    "stack": ["SolidWorks", "Ansys FEA", "GD&T", "Aluminio 7075-T6", "DFM CNC"],
-    "repoLabel": "Consultar ficha de diseño CAD",
+    "stack": ["AutoCAD", "HVAC", "Gestión de Proyectos", "Supervisión"],
+    "repoLabel": "Consultar detalle de perfil",
     "repoUrl": "https://github.com"
   },
   {
-    "id": "wind-turbine-scada",
-    "title": "Detección de anomalías en datos SCADA eólicos",
-    "subtitle": "Modelado no supervisado de curva de potencia y temperatura de caja multiplicadora",
-    "category": "Data Science & ML",
+    "id": "riego-tecnificado-automatizacion",
+    "title": "Sistemas de riego tecnificado y planillas automatizadas",
+    "subtitle": "Ingeniería freelance en cálculo hidráulico, programación y Excel técnico",
+    "category": "Mecánica & CAD",
     "year": "2025",
-    "duration": "4 semanas",
-    "image": "/src/assets/images/project_wind_scada_1797370250490.jpg",
-    "imageAlt": "Aerogeneradores alineados bajo cielo nublado para análisis de telemetría SCADA",
-    "summary": "Análisis exploratorio y detección automática de comportamiento anómalo en registros cada 10 minutos de un parque eólico, separando paradas programadas de desviaciones térmicas.",
-    "problem": "Los datos SCADA reales contienen ruido de sensores, restricciones de red (curtailment) y valores atípicos que distorsionan la curva teórica de potencia vs. velocidad de viento.",
-    "methodology": [
-      "Limpieza y filtrado físico mediante SQL y Pandas eliminando estados de mantenimiento y lecturas nulas.",
-      "Aplicación de DBSCAN e Isolation Forest sobre espacio multidimensional (viento, potencia activa, ángulo de pitch, temperatura).",
-      "Construcción de tablero interactivo para auditar desviaciones térmicas previas a fallos en multiplicadora."
-    ],
-    "results": [
-      { "label": "Registros analizados", "value": "52,400" },
-      { "label": "Anomalías aisladas", "value": "3.8%" },
-      { "label": "Desviación térmica", "value": "+9.4 °C" }
-    ],
-    "stack": ["Python", "Pandas", "Scikit-Learn", "Isolation Forest", "SQL", "Plotly"],
-    "repoLabel": "Ver análisis exploratorio",
-    "repoUrl": "https://github.com"
-  },
-  {
-    "id": "weld-defect-vision",
-    "title": "Clasificación visual de defectos en cordones de soldadura",
-    "subtitle": "Red convolucional ligera para inspección de porosidad y socavado en acero al carbono",
-    "category": "Data Science & ML",
-    "year": "2025",
-    "duration": "5 semanas",
+    "duration": "Freelance",
     "image": "",
-    "imageAlt": "Inspección visual de cordón de soldadura con red convolucional",
-    "summary": "Prototipo de visión por computadora utilizando transfer learning (ResNet-18) para clasificar imágenes macrográficas de soldadura MIG/TIG en tres categorías: conforme, porosidad y falta de fusión.",
-    "problem": "La inspección visual manual en lotes pequeños presenta variabilidad entre inspectores y carece de registro cuantitativo estandarizado.",
+    "imageAlt": "Esquemas de riego tecnificado y automatización de cálculos en planillas",
+    "summary": "Trabajo independiente combinando diseño, cálculo, instalación y programación de riego tecnificado con el desarrollo de hojas de cálculo automatizadas para puntajes, notas y requerimientos formativos.",
+    "problem": "Los cálculos manuales repetitivos —tanto en campo como en gestión académica o administrativa— elevan el riesgo de errores y retrasan entregas.",
     "methodology": [
-      "Curación y aumento de datos controlado (rotaciones, variaciones de iluminación sin deformar geometría del cordón).",
-      "Fine-tuning de ResNet-18 en PyTorch con función de pérdida ponderada por desbalance de clases.",
-      "Evaluación mediante matriz de confusión y mapas Grad-CAM para verificar que el modelo atiende al cordón y no al fondo."
+      "Dimensionamiento, montaje y programación de secuencias para riego tecnificado.",
+      "Diseño de modelos en Excel con validaciones y fórmulas automatizadas para métricas formativas.",
+      "Entrega de herramientas listas para operación continua por equipos no técnicos."
     ],
     "results": [
-      { "label": "Exactitud global", "value": "91.6%" },
-      { "label": "Recall defectos críticos", "value": "93.0%" },
-      { "label": "Tamaño del dataset", "value": "1,840 img" }
+      { "label": "Modalidad", "value": "Freelance" },
+      { "label": "Campo", "value": "Riego + Prog." },
+      { "label": "Ofimática", "value": "Excel auto." }
     ],
-    "stack": ["PyTorch", "OpenCV", "ResNet-18", "Grad-CAM", "NumPy"],
-    "repoLabel": "Ver código de entrenamiento",
+    "stack": ["Excel", "Automatización", "Riego Tecnificado", "Programación"],
+    "repoLabel": "Ver resumen en GitHub",
     "repoUrl": "https://github.com"
   },
   {
-    "id": "pump-curve-automation",
-    "title": "Calculadora paramétrica de punto de operación bomba-sistema",
-    "subtitle": "Script reproducible en Python para ajuste polinomial de curvas H-Q y verificación NPSHa",
+    "id": "tesis-particulas-micrometricas",
+    "title": "Caracterización de partículas micrométricas",
+    "subtitle": "Trabajo de graduación en ingeniería mecánica",
     "category": "Mecánica & CAD",
     "year": "2024",
-    "duration": "3 semanas",
+    "duration": "Tesis",
     "image": "",
-    "imageAlt": "Gráfico de curva característica bomba-sistema y punto de operación",
-    "summary": "Herramienta automatizada que ingiere tablas de fabricantes en CSV, ajusta curvas características mediante mínimos cuadrados y calcula la intersección exacta con la curva de pérdidas de tubería (Darcy-Weisbach).",
-    "problem": "Dimensionar sistemas de bombeo manualmente a partir de catálogos impresos consumía tiempo y dificultaba comparar escenarios de variación de velocidad o rugosidad.",
+    "imageAlt": "Estudio experimental de determinación y caracterización de partículas micrométricas",
+    "summary": "Investigación de graduación centrada en la determinación y caracterización experimental de partículas micrométricas, con rigor metrológico y documentación técnica.",
+    "problem": "Caracterizar distribuciones a escala micrométrica requiere protocolos experimentales consistentes para evitar sesgos de medición o interpretación.",
     "methodology": [
-      "Cálculo automático del factor de fricción mediante la ecuación implícita de Colebrook-White resuelta numéricamente.",
-      "Ajuste polinomial de curvas de altura manométrica, potencia al eje y eficiencia hidráulica con SciPy.",
-      "Exportación directa de gráficos de operación y alertas cuando NPSHa < NPSHr + margen de seguridad."
+      "Definición del marco experimental y preparación de muestras para análisis.",
+      "Registro, depuración y tratamiento estadístico de mediciones obtenidas.",
+      "Redacción y defensa de resultados ante comisión académica."
     ],
     "results": [
-      { "label": "Error de ajuste H-Q", "value": "< 0.8%" },
-      { "label": "Tiempo de cálculo", "value": "1.2 s" },
-      { "label": "Escenarios evaluados", "value": "24 redes" }
+      { "label": "Calificación", "value": "6.9 / 7.0" },
+      { "label": "Escala", "value": "Micrométrica" },
+      { "label": "Tipo", "value": "Graduación" }
     ],
-    "stack": ["Python", "NumPy", "SciPy", "Mecánica de Fluidos", "Matplotlib"],
-    "repoLabel": "Abrir librería en GitHub",
+    "stack": ["Investigación", "Análisis Numérico", "Ingeniería Mecánica"],
+    "repoLabel": "Ver perfil académico",
     "repoUrl": "https://github.com"
   }
 ]
