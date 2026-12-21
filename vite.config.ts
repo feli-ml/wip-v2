@@ -7,7 +7,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   
   return {
-    base:'/wip/',
+    base:'/wip-v2/',
     plugins: [
       react(),
       tailwindcss(),
