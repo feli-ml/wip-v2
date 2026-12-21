@@ -1,0 +1,110 @@
+{
+  "groups": [
+    {
+      "number": "01.",
+      "title": "Ingeniería Mecánica y Simulación",
+      "category": "Ingeniería Mecánica",
+      "description": "Base sólida en física aplicada, manufactura y modelado estructural que fundamenta la interpretación crítica de cualquier dato industrial.",
+      "items": [
+        {
+          "name": "Diseño CAD 3D y Paramétrico",
+          "context": "SolidWorks · Autodesk Fusion 360",
+          "application": "Ensambles, planos de fabricación y tolerancias GD&T"
+        },
+        {
+          "name": "Análisis por Elementos Finitos (FEA)",
+          "context": "Ansys Mechanical · Static & Thermal",
+          "application": "Estudios de rigidez, convergencia de malla y optimización topológica"
+        },
+        {
+          "name": "Termodinámica y Mecánica de Fluidos",
+          "context": "Transferencia de calor · Redes hidráulicas",
+          "application": "Balance energético, pérdidas de carga y selección de turbomáquinas"
+        },
+        {
+          "name": "Vibraciones y Mantenimiento Industrial",
+          "context": "Cinemática · Diagnóstico de fallas",
+          "application": "Lectura espectral de rodamientos, desbalanceo y desalineación"
+        }
+      ]
+    },
+    {
+      "number": "02.",
+      "title": "Ciencia de Datos y Machine Learning",
+      "category": "Data Science & ML",
+      "description": "Enfoque práctico orientado a convertir series temporales, sensores físicos y registros experimentales en modelos validados y explicables.",
+      "items": [
+        {
+          "name": "Aprendizaje Supervisado",
+          "context": "Scikit-Learn · XGBoost · Regresión y Clasificación",
+          "application": "Modelado predictivo, validación cruzada y ajuste de hiperparámetros"
+        },
+        {
+          "name": "Aprendizaje No Supervisado y Anomalías",
+          "context": "Isolation Forest · DBSCAN · PCA",
+          "application": "Detección de desviaciones en telemetría SCADA sin etiquetas previas"
+        },
+        {
+          "name": "Fundamentos de Deep Learning",
+          "context": "PyTorch · Redes MLP y CNN",
+          "application": "Modelos surrogados sobre FEA y clasificación de imágenes técnicas"
+        },
+        {
+          "name": "Procesamiento de Señales y Estadística",
+          "context": "SciPy · FFT · Estadística inferencial",
+          "application": "Extracción de características frecuenciales y pruebas de hipótesis"
+        }
+      ]
+    },
+    {
+      "number": "03.",
+      "title": "Datos, Código y Visualización",
+      "category": "Código & Datos",
+      "description": "Herramientas de programación y análisis reproducible para estructurar flujos de trabajo limpios desde la ingesta hasta el reporte técnico.",
+      "items": [
+        {
+          "name": "Python Científico y Tabular",
+          "context": "NumPy · Pandas · Jupyter",
+          "application": "Limpieza de datasets, ingeniería de variables y automatización numérica"
+        },
+        {
+          "name": "Bases de Datos y Consultas Analíticas",
+          "context": "SQL · PostgreSQL · DuckDB",
+          "application": "Agregaciones temporales, joins y filtrado de series industriales"
+        },
+        {
+          "name": "Visualización Técnica e Interactiva",
+          "context": "Matplotlib · Seaborn · Plotly",
+          "application": "Gráficos de diagnóstico, mapas de calor y curvas características"
+        },
+        {
+          "name": "Control de Versiones y Reproducibilidad",
+          "context": "Git · GitHub · Entornos virtuales",
+          "application": "Documentación clara de experimentos y código modular"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "eyebrow": "Aprendizaje continuo",
+    "title": "Temas que estoy profundizando actualmente",
+    "description": "Además de consolidar estadística aplicada, dedico tiempo semanal a conectar modelos de Machine Learning con restricciones físicas reales.",
+    "milestones": [
+      {
+        "topic": "Physics-Informed Neural Networks (PINNs)",
+        "focus": "Integración de ecuaciones diferenciales parciales en la función de pérdida de modelos en PyTorch.",
+        "reference": "Transferencia de calor 1D/2D sin malla"
+      },
+      {
+        "topic": "Ingeniería de características en series temporales",
+        "focus": "Ventanas deslizantes, descomposición wavelet y estimación de vida útil remanente (RUL).",
+        "reference": "Mantenimiento predictivo industrial"
+      },
+      {
+        "topic": "Despliegue reproducible de modelos",
+        "focus": "Empaquetado de pipelines con FastAPI, validación de esquemas y pruebas unitarias en Python.",
+        "reference": "Transición de notebook a servicio"
+      }
+    ]
+  }
+}

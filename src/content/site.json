@@ -1,0 +1,108 @@
+{
+  "profile": {
+    "name": "Felipe Moreno",
+    "roleLine": "Ingeniero Mecánico · Ciencia de Datos & Machine Learning",
+    "email": "fm@gmail.com",
+    "location": "Chile",
+    "availability": "Disponible para colaboraciones técnicas y roles junior en Ciencia de Datos y Machine Learning",
+    "socialLinks": [
+      { "label": "GitHub", "url": "https://github.com" },
+      { "label": "LinkedIn", "url": "https://linkedin.com" }
+    ]
+  },
+  "navigation": {
+    "links": [
+      { "href": "#inicio", "label": "Inicio" },
+      { "href": "#proyectos", "label": "Proyectos" },
+      { "href": "#habilidades", "label": "Habilidades" },
+      { "href": "#contacto", "label": "Contacto" }
+    ],
+    "primaryCtaLabel": "Hablemos",
+    "primaryCtaHref": "#contacto"
+  },
+  "hero": {
+    "headline": "Del diseño mecánico a los modelos predictivos.",
+    "bio": "Soy ingeniero mecánico en transición activa hacia la Ciencia de Datos y el Machine Learning. Combino criterio físico, simulación por elementos finitos y análisis estadístico en Python para transformar datos de sensores y sistemas industriales en decisiones medibles.",
+    "primaryCtaLabel": "Explorar proyectos",
+    "primaryCtaHref": "#proyectos",
+    "secondaryCtaLabel": "Ver habilidades y stack",
+    "secondaryCtaHref": "#habilidades",
+    "image": "/src/assets/images/hero_engineering_workspace_1797370250244.jpg",
+    "imageAlt": "Espacio de trabajo de ingeniería mecánica con pieza mecanizada en aluminio, calibrador vernier y monitor con malla de elementos finitos",
+    "imageCaption": "Mecanizado de precisión, malla FEA y validación numérica en un mismo flujo.",
+    "fallbackTitle": "Ingeniería Física & Modelado de Datos",
+    "fallbackSubtitle": "CAD · Elementos Finitos · Python · Machine Learning",
+    "metrics": [
+      {
+        "value": "4+ años",
+        "label": "Experiencia en diseño mecánico, CAD 3D y análisis estructural"
+      },
+      {
+        "value": "6 proyectos",
+        "label": "Casos documentados entre simulación física y modelos predictivos"
+      },
+      {
+        "value": "Python · SQL",
+        "label": "Flujo principal para limpieza, análisis de señales y modelado"
+      },
+      {
+        "value": "FEA + ML",
+        "label": "Enfoque híbrido en mantenimiento predictivo y modelos surrogados"
+      }
+    ]
+  },
+  "projectsSection": {
+    "eyebrow": "Portafolio técnico",
+    "title": "Proyectos entre ingeniería física y ciencia de datos",
+    "description": "Cada proyecto documenta el problema físico o industrial, la metodología de análisis y métricas verificables de desempeño.",
+    "allFilterLabel": "Todos",
+    "cardActionLabel": "Ver caso",
+    "modalCloseLabel": "Cerrar vista",
+    "modalProblemTitle": "Planteamiento del problema",
+    "modalMethodologyTitle": "Metodología aplicada",
+    "modalToolsLabel": "Herramientas y técnicas"
+  },
+  "skillsSection": {
+    "eyebrow": "Habilidades y formación",
+    "title": "Fundamento físico combinado con análisis computacional",
+    "description": "Mi enfoque une la comprensión de sistemas mecánicos reales con herramientas modernas de programación, estadística y aprendizaje automático.",
+    "allFilterLabel": "Todas"
+  },
+  "contactSection": {
+    "eyebrow": "Contacto directo",
+    "title": "Abierto a proyectos técnicos y oportunidades en datos",
+    "description": "Si buscas un perfil con base en ingeniería mecánica que aporte criterio físico al análisis de datos, modelado predictivo o automatización de cálculos en Python, escríbeme directamente.",
+    "emailLabel": "Correo electrónico",
+    "copyEmailLabel": "Copiar correo",
+    "copiedEmailLabel": "Copiado",
+    "availabilityLabel": "Disponibilidad y ubicación",
+    "socialLabel": "Perfiles profesionales",
+    "responseSlaText": "Respuesta habitual en menos de 24 horas hábiles.",
+    "submitLabel": "Enviar mensaje",
+    "topics": [
+      "Proyecto de Data Science / ML",
+      "Ingeniería Mecánica / Simulación FEA",
+      "Oportunidad laboral o pasantía",
+      "Colaboración técnica o consulta"
+    ],
+    "formLabels": {
+      "name": "Nombre",
+      "namePlaceholder": "Ej. Camila Rojas",
+      "email": "Correo electrónico",
+      "emailPlaceholder": "camila@empresa.com",
+      "topic": "Motivo de contacto",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntame sobre el proyecto, el contexto de datos o el desafío técnico..."
+    },
+    "confirmation": {
+      "title": "Mensaje preparado para envío",
+      "openMailLabel": "Abrir en mi correo",
+      "resetLabel": "Enviar otro mensaje"
+    }
+  },
+  "footer": {
+    "copyrightText": "© 2026 Felipe Moreno. Portafolio personal y proyectos técnicos.",
+    "creditsPrefix": "Créditos de desarrollo: construido con asistencia de",
+    "creditsHighlight": "Google Gemini"
+  }
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "predictive-bearing-rul",
+    "title": "Mantenimiento predictivo en rodamientos industriales",
+    "subtitle": "Clasificación de fallas tempranas mediante espectro FFT y Gradient Boosting",
+    "category": "Híbridos",
+    "year": "2026",
+    "duration": "8 semanas",
+    "featured": true,
+    "image": "/src/assets/images/project_bearing_vibration_1797370249587.jpg",
+    "imageAlt": "Rodamiento industrial de bolas en acero sobre superficie técnica anodizada",
+    "summary": "Pipeline completo para procesar señales de acelerómetros de alta frecuencia, extraer características espectrales de rodamientos (BPFO, BPFI, RMS, curtosis) y predecir degradación antes de la falla catastrófica.",
+    "problem": "En maquinaria rotativa, los umbrales fijos de vibración suelen disparar alertas demasiado tarde. Se buscó detectar anomalías incipientes en pista interna y externa combinando análisis mecánico de frecuencias con aprendizaje supervisado.",
+    "methodology": [
+      "Limpieza y segmentación temporal de series de vibración muestreadas a 20 kHz (dataset NASA IMS).",
+      "Transformada Rápida de Fourier (FFT) y cálculo de indicadores estadísticos: RMS, factor de cresta, asimetría y curtosis.",
+      "Entrenamiento comparativo entre Random Forest, XGBoost y regresión logística con validación cruzada temporal.",
+      "Interpretabilidad de variables con valores SHAP para correlacionar el peso de las frecuencias características."
+    ],
+    "results": [
+      { "label": "F1-Score en prueba", "value": "94.2%" },
+      { "label": "Ventana de anticipación", "value": "36 h" },
+      { "label": "Falsos positivos", "value": "-41%" }
+    ],
+    "stack": ["Python", "SciPy", "Scikit-Learn", "XGBoost", "SHAP", "Análisis FFT"],
+    "repoLabel": "Ver notebook técnico en GitHub",
+    "repoUrl": "https://github.com"
+  },
+  {
+    "id": "thermal-surrogate-ml",
+    "title": "Modelo surrogado de transferencia térmica sobre FEA",
+    "subtitle": "Aproximación rápida de temperatura máxima en disipadores mediante redes neuronales",
+    "category": "Híbridos",
+    "year": "2026",
+    "duration": "6 semanas",
+    "image": "/src/assets/images/project_thermal_fea_1797370250202.jpg",
+    "imageAlt": "Render técnico isométrico de disipador de aluminio con malla térmica de elementos finitos",
+    "summary": "Red neuronal multicapa entrenada con 320 simulaciones paramétricas de Ansys Steady-State Thermal para estimar caídas térmicas y resistencia convectiva en fracciones de segundo.",
+    "problem": "Explorar decenas de configuraciones de espesor de aleta, paso y velocidad de flujo en FEA requería horas de cómputo por iteración durante la fase conceptual.",
+    "methodology": [
+      "Diseño de experimentos (Latin Hypercube Sampling) variando 5 parámetros geométricos y flujo de aire.",
+      "Automatización de barrido paramétrico en Ansys y exportación estructurada de resultados nodales.",
+      "Entrenamiento de perceptrón multicapa en PyTorch con regularización L2 y normalización de entradas físicas."
+    ],
+    "results": [
+      { "label": "Error absoluto medio", "value": "1.15 °C" },
+      { "label": "R² en validación", "value": "0.986" },
+      { "label": "Tiempo de inferencia", "value": "0.4 s" }
+    ],
+    "stack": ["PyTorch", "Ansys Mechanical", "Pandas", "Latin Hypercube", "Matplotlib"],
+    "repoLabel": "Explorar arquitectura del modelo",
+    "repoUrl": "https://github.com"
+  },
+  {
+    "id": "aerospace-bracket-topology",
+    "title": "Optimización topológica de soporte estructural",
+    "subtitle": "Reducción de masa en aleación Al 7075-T6 manteniendo factor de seguridad",
+    "category": "Mecánica & CAD",
+    "year": "2025",
+    "duration": "5 semanas",
+    "image": "/src/assets/images/project_cad_bracket_1797370250526.jpg",
+    "imageAlt": "Soporte estructural de aluminio optimizado topológicamente y mecanizado por CNC",
+    "summary": "Rediseño estructural de un soporte sometido a carga combinada de flexión y torsión, aplicando restricción de rigidez y verificación de manufacturabilidad para mecanizado CNC de 3 ejes.",
+    "problem": "El componente original presentaba sobredimensionamiento en zonas de baja tensión von Mises, penalizando el peso total del subensamble.",
+    "methodology": [
+      "Definición de envolvente de diseño, casos de carga críticos (4.5 kN) y condiciones de contorno en soportes.",
+      "Optimización topológica iterativa con objetivo de minimizar masa sujeta a límite de desplazamiento.",
+      "Reconstrucción paramétrica limpia en SolidWorks y verificación final no lineal con malla refinada."
+    ],
+    "results": [
+      { "label": "Reducción de masa", "value": "-34.0%" },
+      { "label": "Factor de seguridad", "value": "2.42" },
+      { "label": "Tensión máx. von Mises", "value": "188 MPa" }
+    ],
+    "stack": ["SolidWorks", "Ansys FEA", "GD&T", "Aluminio 7075-T6", "DFM CNC"],
+    "repoLabel": "Consultar ficha de diseño CAD",
+    "repoUrl": "https://github.com"
+  },
+  {
+    "id": "wind-turbine-scada",
+    "title": "Detección de anomalías en datos SCADA eólicos",
+    "subtitle": "Modelado no supervisado de curva de potencia y temperatura de caja multiplicadora",
+    "category": "Data Science & ML",
+    "year": "2025",
+    "duration": "4 semanas",
+    "image": "/src/assets/images/project_wind_scada_1797370250490.jpg",
+    "imageAlt": "Aerogeneradores alineados bajo cielo nublado para análisis de telemetría SCADA",
+    "summary": "Análisis exploratorio y detección automática de comportamiento anómalo en registros cada 10 minutos de un parque eólico, separando paradas programadas de desviaciones térmicas.",
+    "problem": "Los datos SCADA reales contienen ruido de sensores, restricciones de red (curtailment) y valores atípicos que distorsionan la curva teórica de potencia vs. velocidad de viento.",
+    "methodology": [
+      "Limpieza y filtrado físico mediante SQL y Pandas eliminando estados de mantenimiento y lecturas nulas.",
+      "Aplicación de DBSCAN e Isolation Forest sobre espacio multidimensional (viento, potencia activa, ángulo de pitch, temperatura).",
+      "Construcción de tablero interactivo para auditar desviaciones térmicas previas a fallos en multiplicadora."
+    ],
+    "results": [
+      { "label": "Registros analizados", "value": "52,400" },
+      { "label": "Anomalías aisladas", "value": "3.8%" },
+      { "label": "Desviación térmica", "value": "+9.4 °C" }
+    ],
+    "stack": ["Python", "Pandas", "Scikit-Learn", "Isolation Forest", "SQL", "Plotly"],
+    "repoLabel": "Ver análisis exploratorio",
+    "repoUrl": "https://github.com"
+  },
+  {
+    "id": "weld-defect-vision",
+    "title": "Clasificación visual de defectos en cordones de soldadura",
+    "subtitle": "Red convolucional ligera para inspección de porosidad y socavado en acero al carbono",
+    "category": "Data Science & ML",
+    "year": "2025",
+    "duration": "5 semanas",
+    "image": "",
+    "imageAlt": "Inspección visual de cordón de soldadura con red convolucional",
+    "summary": "Prototipo de visión por computadora utilizando transfer learning (ResNet-18) para clasificar imágenes macrográficas de soldadura MIG/TIG en tres categorías: conforme, porosidad y falta de fusión.",
+    "problem": "La inspección visual manual en lotes pequeños presenta variabilidad entre inspectores y carece de registro cuantitativo estandarizado.",
+    "methodology": [
+      "Curación y aumento de datos controlado (rotaciones, variaciones de iluminación sin deformar geometría del cordón).",
+      "Fine-tuning de ResNet-18 en PyTorch con función de pérdida ponderada por desbalance de clases.",
+      "Evaluación mediante matriz de confusión y mapas Grad-CAM para verificar que el modelo atiende al cordón y no al fondo."
+    ],
+    "results": [
+      { "label": "Exactitud global", "value": "91.6%" },
+      { "label": "Recall defectos críticos", "value": "93.0%" },
+      { "label": "Tamaño del dataset", "value": "1,840 img" }
+    ],
+    "stack": ["PyTorch", "OpenCV", "ResNet-18", "Grad-CAM", "NumPy"],
+    "repoLabel": "Ver código de entrenamiento",
+    "repoUrl": "https://github.com"
+  },
+  {
+    "id": "pump-curve-automation",
+    "title": "Calculadora paramétrica de punto de operación bomba-sistema",
+    "subtitle": "Script reproducible en Python para ajuste polinomial de curvas H-Q y verificación NPSHa",
+    "category": "Mecánica & CAD",
+    "year": "2024",
+    "duration": "3 semanas",
+    "image": "",
+    "imageAlt": "Gráfico de curva característica bomba-sistema y punto de operación",
+    "summary": "Herramienta automatizada que ingiere tablas de fabricantes en CSV, ajusta curvas características mediante mínimos cuadrados y calcula la intersección exacta con la curva de pérdidas de tubería (Darcy-Weisbach).",
+    "problem": "Dimensionar sistemas de bombeo manualmente a partir de catálogos impresos consumía tiempo y dificultaba comparar escenarios de variación de velocidad o rugosidad.",
+    "methodology": [
+      "Cálculo automático del factor de fricción mediante la ecuación implícita de Colebrook-White resuelta numéricamente.",
+      "Ajuste polinomial de curvas de altura manométrica, potencia al eje y eficiencia hidráulica con SciPy.",
+      "Exportación directa de gráficos de operación y alertas cuando NPSHa < NPSHr + margen de seguridad."
+    ],
+    "results": [
+      { "label": "Error de ajuste H-Q", "value": "< 0.8%" },
+      { "label": "Tiempo de cálculo", "value": "1.2 s" },
+      { "label": "Escenarios evaluados", "value": "24 redes" }
+    ],
+    "stack": ["Python", "NumPy", "SciPy", "Mecánica de Fluidos", "Matplotlib"],
+    "repoLabel": "Abrir librería en GitHub",
+    "repoUrl": "https://github.com"
+  }
+]
