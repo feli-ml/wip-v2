@@ -4,11 +4,11 @@
     "roleLine": "Ingeniero Mecánico · Ciencia de Datos & Machine Learning",
     "avatar": "",
     "location": "Chile",
-    "avatarAlt": "Avatar o logo de Martín López",
-    "email": "fm@gmail.com",
-    "availability": "Disponible para colaboraciones técnicas y roles junior en Ciencia de Datos y Machine Learning",
+    "avatarAlt": "Avatar o logo de Felipe Moreno",
+    "email": "[correo@proveedor.com]",
+    "availability": "Disponible para colaboraciones técnicas y roles en Ciencia de Datos, Machine Learning o Ingeniería",
     "socialLinks": [
-      { "label": "GitHub", "url": "https://github.com" },
+      { "label": "GitHub", "url": "https://github.com/feli-ml" },
       { "label": "LinkedIn", "url": "https://linkedin.com" }
     ]
   },
@@ -24,39 +24,39 @@
   },
   "hero": {
     "headline": "Del diseño mecánico a los modelos predictivos.",
-    "bio": "Soy ingeniero mecánico en transición activa hacia la Ciencia de Datos y el Machine Learning. Combino criterio físico, simulación por elementos finitos y análisis estadístico en Python para transformar datos de sensores y sistemas industriales en decisiones medibles.",
+    "bio": "Soy ingeniero mecánico chileno apasionado por la programación, la tecnología y el análisis de datos. Combino experiencia en el ciclo completo de proyectos reales —como HVAC y riego tecnificado— con herramientas de Data Science, Machine Learning y desarrollo web para crear soluciones automatizadas e inteligentes.",
     "primaryCtaLabel": "Explorar proyectos",
     "primaryCtaHref": "#proyectos",
     "secondaryCtaLabel": "Ver habilidades y stack",
     "secondaryCtaHref": "#habilidades",
     "image": "/src/assets/images/hero_engineering_workspace_1797370250244.jpg",
-    "imageAlt": "Espacio de trabajo de ingeniería mecánica con pieza mecanizada en aluminio, calibrador vernier y monitor con malla de elementos finitos",
-    "imageCaption": "Mecanizado de precisión, malla FEA y validación numérica en un mismo flujo.",
-    "fallbackTitle": "Ingeniería Física & Modelado de Datos",
-    "fallbackSubtitle": "CAD · Elementos Finitos · Python · Machine Learning",
+    "imageAlt": "Espacio de trabajo de ingeniería mecánica y análisis de datos",
+    "imageCaption": "Ingeniería de terreno, automatización y modelos predictivos en un mismo flujo.",
+    "fallbackTitle": "Ingeniería Mecánica & Data Science",
+    "fallbackSubtitle": "HVAC · Riego · Python · Machine Learning",
     "metrics": [
       {
-        "value": "4+ años",
-        "label": "Experiencia en diseño mecánico, CAD 3D y análisis estructural"
+        "value": "HVAC & Riego",
+        "label": "Diseño, gestión, cálculo y supervisión integral de proyectos"
       },
       {
-        "value": "6 proyectos",
-        "label": "Casos documentados entre simulación física y modelos predictivos"
+        "value": "3 idiomas",
+        "label": "Español (Nativo) · Inglés (B2) · Alemán (B2)"
       },
       {
         "value": "Python · SQL",
-        "label": "Flujo principal para limpieza, análisis de señales y modelado"
+        "label": "Pandas, NumPy, Scikit-Learn, Flask y PostgreSQL"
       },
       {
-        "value": "FEA + ML",
-        "label": "Enfoque híbrido en mantenimiento predictivo y modelos surrogados"
+        "value": "Data & IA",
+        "label": "Diplomado en Big Data & ML (U. Autónoma de Chile)"
       }
     ]
   },
   "projectsSection": {
     "eyebrow": "Portafolio técnico",
-    "title": "Proyectos entre ingeniería física y ciencia de datos",
-    "description": "Cada proyecto documenta el problema físico o industrial, la metodología de análisis y métricas verificables de desempeño.",
+    "title": "Proyectos entre datos, IA e ingeniería aplicada",
+    "description": "Una selección de desarrollos personales, análisis de datos reales y herramientas creativas que reflejan mi enfoque analítico y técnico.",
     "allFilterLabel": "Todos",
     "cardActionLabel": "Ver caso",
     "modalCloseLabel": "Cerrar vista",
@@ -66,14 +66,14 @@
   },
   "skillsSection": {
     "eyebrow": "Habilidades y formación",
-    "title": "Fundamento físico combinado con análisis computacional",
-    "description": "Mi enfoque une la comprensión de sistemas mecánicos reales con herramientas modernas de programación, estadística y aprendizaje automático.",
+    "title": "Base en ingeniería combinada con tecnología y datos",
+    "description": "Uno la resolución de problemas de ingeniería física con programación, análisis estadístico, automatización y machine learning.",
     "allFilterLabel": "Todas"
   },
   "contactSection": {
     "eyebrow": "Contacto directo",
     "title": "Abierto a proyectos técnicos y oportunidades en datos",
-    "description": "Si buscas un perfil con base en ingeniería mecánica que aporte criterio físico al análisis de datos, modelado predictivo o automatización de cálculos en Python, escríbeme directamente.",
+    "description": "Si buscas un perfil con base en ingeniería mecánica que aporte criterio analítico al análisis de datos, desarrollo de modelos o automatización de procesos, escríbeme directamente.",
     "emailLabel": "Correo electrónico",
     "copyEmailLabel": "Copiar correo",
     "copiedEmailLabel": "Copiado",
@@ -83,9 +83,10 @@
     "submitLabel": "Enviar mensaje",
     "topics": [
       "Proyecto de Data Science / ML",
-      "Ingeniería Mecánica / Simulación FEA",
-      "Oportunidad laboral o pasantía",
-      "Colaboración técnica o consulta"
+      "Ingeniería Mecánica",
+      "Ingeniería HVAC o Riego Tecnificado",
+      "Oportunidad laboral, pasantía o colaboración",
+      "consultoría técnica"
     ],
     "formLabels": {
       "name": "Nombre",
