@@ -17,6 +17,8 @@ export interface SiteConfig {
   profile: {
     name: string;
     roleLine: string;
+    avatar?: string;
+    avatarAlt?: string;
     email: string;
     location: string;
     availability: string;
