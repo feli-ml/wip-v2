@@ -1,4 +1,4 @@
-import { AlertCircle, ArrowUpRight, Check, Copy, Mail, Send } from 'lucide-react';
+import { AlertCircle, ArrowUpRight, Check, Copy, Github, Linkedin, Mail, Send } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
 import { siteConfig } from '../content/portfolio';
 
@@ -129,19 +129,32 @@ export function ContactSection() {
 
                 <div>
                   <p className="text-xs font-medium text-slate-500">{contactSection.socialLabel}</p>
-                  <div className="mt-2 flex flex-wrap items-center gap-6">
-                    {profile.socialLinks.map((social) => (
-                      <a
-                        key={social.label}
-                        href={social.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-sm font-medium text-slate-800 underline underline-offset-4 decoration-slate-300 hover:text-blue-700 hover:decoration-blue-700 whitespace-nowrap"
-                      >
-                        {social.label}
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </a>
-                    ))}
+                  <div className="mt-2.5 flex flex-wrap items-center gap-3">
+                    {profile.socialLinks.map((social) => {
+                      const lowerLabel = social.label.toLowerCase();
+                      const SocialIcon = lowerLabel.includes('github')
+                        ? Github
+                        : lowerLabel.includes('linkedin')
+                          ? Linkedin
+                          : null;
+
+                      return (
+                        <a
+                          key={social.label}
+                          href={social.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm font-medium text-slate-800 transition-colors duration-150 hover:border-blue-200 hover:bg-blue-50 hover:text-blue-700 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                        >
+                          {SocialIcon && <SocialIcon className="h-4 w-4 shrink-0" aria-hidden="true" />}
+                          <span>{social.label}</span>
+                          <ArrowUpRight
+                            className="h-3.5 w-3.5 text-slate-400 transition-colors duration-150 group-hover:text-blue-700"
+                            aria-hidden="true"
+                          />
+                        </a>
+                      );
+                    })}
                   </div>
                 </div>
               </div>
