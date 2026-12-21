@@ -2,108 +2,108 @@
   "groups": [
     {
       "number": "01.",
-      "title": "Ingeniería Mecánica y Simulación",
-      "category": "Ingeniería Mecánica",
-      "description": "Base sólida en física aplicada, manufactura y modelado estructural que fundamenta la interpretación crítica de cualquier dato industrial.",
+      "title": "Ingeniería Mecánica y Proyectos",
+      "category": "Ingeniería",
+      "description": "Experiencia en el ciclo completo de proyectos reales, uniendo diseño, cálculo y supervisión en terreno con criterio analítico.",
       "items": [
         {
-          "name": "Diseño CAD 3D y Paramétrico",
-          "context": "SolidWorks · Autodesk Fusion 360",
-          "application": "Ensambles, planos de fabricación y tolerancias GD&T"
+          "name": "Proyectos HVAC",
+          "context": "Diseño · Gestión · Supervisión · Análisis",
+          "application": "Desarrollo integral de proyectos desde la planificación inicial hasta su instalación y puesta en marcha"
         },
         {
-          "name": "Análisis por Elementos Finitos (FEA)",
-          "context": "Ansys Mechanical · Static & Thermal",
-          "application": "Estudios de rigidez, convergencia de malla y optimización topológica"
+          "name": "Sistemas de Riego Tecnificado",
+          "context": "Freelance · Cálculo hidráulico · Programación",
+          "application": "Análisis, diseño, instalación y programación de soluciones de riego automatizado"
         },
         {
-          "name": "Termodinámica y Mecánica de Fluidos",
-          "context": "Transferencia de calor · Redes hidráulicas",
-          "application": "Balance energético, pérdidas de carga y selección de turbomáquinas"
+          "name": "Diseño Técnico y Planimetría",
+          "context": "AutoCAD · Documentación de ingeniería",
+          "application": "Elaboración de planos, esquemas y especificaciones para ejecución de obras"
         },
         {
-          "name": "Vibraciones y Mantenimiento Industrial",
-          "context": "Cinemática · Diagnóstico de fallas",
-          "application": "Lectura espectral de rodamientos, desbalanceo y desalineación"
+          "name": "Investigación Experimental",
+          "context": "Trabajo de graduación · [Nombre Universidad]",
+          "application": "Determinación y caracterización de partículas micrométricas"
         }
       ]
     },
     {
       "number": "02.",
-      "title": "Ciencia de Datos y Machine Learning",
+      "title": "Data Science y Machine Learning",
       "category": "Data Science & ML",
-      "description": "Enfoque práctico orientado a convertir series temporales, sensores físicos y registros experimentales en modelos validados y explicables.",
+      "description": "Herramientas y metodologías para explorar datos reales, entrenar modelos predictivos y resolver problemas mediante inteligencia artificial.",
       "items": [
         {
-          "name": "Aprendizaje Supervisado",
-          "context": "Scikit-Learn · XGBoost · Regresión y Clasificación",
-          "application": "Modelado predictivo, validación cruzada y ajuste de hiperparámetros"
+          "name": "Python para Ciencia de Datos",
+          "context": "Pandas · NumPy · Scikit-Learn",
+          "application": "Limpieza, análisis exploratorio, preparación de datos y modelado predictivo"
         },
         {
-          "name": "Aprendizaje No Supervisado y Anomalías",
-          "context": "Isolation Forest · DBSCAN · PCA",
-          "application": "Detección de desviaciones en telemetría SCADA sin etiquetas previas"
+          "name": "Procesamiento de Lenguaje Natural (NLP)",
+          "context": "Análisis de texto · Machine Learning",
+          "application": "Extracción de patrones y estructuración de información a partir de datos no estructurados"
         },
         {
-          "name": "Fundamentos de Deep Learning",
-          "context": "PyTorch · Redes MLP y CNN",
-          "application": "Modelos surrogados sobre FEA y clasificación de imágenes técnicas"
+          "name": "Visión por Computadora e IA Aplicada",
+          "context": "MobileNet · Streamlit · IA Generativa",
+          "application": "Clasificación de imágenes en aplicaciones web y desarrollo experimental de apps interactivas"
         },
         {
-          "name": "Procesamiento de Señales y Estadística",
-          "context": "SciPy · FFT · Estadística inferencial",
-          "application": "Extracción de características frecuenciales y pruebas de hipótesis"
+          "name": "Automatización y Ofimática Avanzada",
+          "context": "Excel · Google Data Analytics",
+          "application": "Simplificación y automatización de cálculos de puntajes, notas y requerimientos formativos"
         }
       ]
     },
     {
       "number": "03.",
-      "title": "Datos, Código y Visualización",
+      "title": "Desarrollo Web, Datos y Herramientas",
       "category": "Código & Datos",
-      "description": "Herramientas de programación y análisis reproducible para estructurar flujos de trabajo limpios desde la ingesta hasta el reporte técnico.",
+      "description": "Base de desarrollo Full Stack y gestión de datos para llevar los análisis y modelos desde el entorno local hacia aplicaciones funcionales.",
       "items": [
         {
-          "name": "Python Científico y Tabular",
-          "context": "NumPy · Pandas · Jupyter",
-          "application": "Limpieza de datasets, ingeniería de variables y automatización numérica"
+          "name": "Desarrollo Web y APIs",
+          "context": "Flask · JavaScript (Full Stack)",
+          "application": "Construcción de aplicaciones web, servicios backend e interfaces interactivas"
         },
         {
-          "name": "Bases de Datos y Consultas Analíticas",
-          "context": "SQL · PostgreSQL · DuckDB",
-          "application": "Agregaciones temporales, joins y filtrado de series industriales"
+          "name": "Bases de Datos Relacionales",
+          "context": "SQL · PostgreSQL",
+          "application": "Consultas analíticas, estructuración de datos y soporte a aplicaciones"
         },
         {
-          "name": "Visualización Técnica e Interactiva",
-          "context": "Matplotlib · Seaborn · Plotly",
-          "application": "Gráficos de diagnóstico, mapas de calor y curvas características"
+          "name": "Contenedores y Control de Versiones",
+          "context": "Docker · Git · GitHub",
+          "application": "Reproducibilidad de entornos, trabajo colaborativo y despliegue ordenado de proyectos"
         },
         {
-          "name": "Control de Versiones y Reproducibilidad",
-          "context": "Git · GitHub · Entornos virtuales",
-          "application": "Documentación clara de experimentos y código modular"
+          "name": "Idiomas",
+          "context": "Español (Nativo) · Inglés (B2) · Alemán (B2)",
+          "application": "Comunicación técnica, lectura de documentación y colaboración en entornos internacionales"
         }
       ]
     }
   ],
   "learning": {
-    "eyebrow": "Aprendizaje continuo",
-    "title": "Temas que estoy profundizando actualmente",
-    "description": "Además de consolidar estadística aplicada, dedico tiempo semanal a conectar modelos de Machine Learning con restricciones físicas reales.",
+    "eyebrow": "Formación continua",
+    "title": "Especialización y estudios en curso",
+    "description": "Complementando mi base en ingeniería mecánica y los bootcamps en Full Stack JavaScript, Data Science y Machine Learning con formación formal en datos.",
     "milestones": [
       {
-        "topic": "Physics-Informed Neural Networks (PINNs)",
-        "focus": "Integración de ecuaciones diferenciales parciales en la función de pérdida de modelos en PyTorch.",
-        "reference": "Transferencia de calor 1D/2D sin malla"
+        "topic": "Diplomado en Big Data & Machine Learning",
+        "focus": "Profundización en arquitectura de datos, algoritmos de aprendizaje automático y proyectos aplicados.",
+        "reference": "Universidad Autónoma de Chile · En curso"
       },
       {
-        "topic": "Ingeniería de características en series temporales",
-        "focus": "Ventanas deslizantes, descomposición wavelet y estimación de vida útil remanente (RUL).",
-        "reference": "Mantenimiento predictivo industrial"
+        "topic": "Google Advanced Data Analytics Certificate",
+        "focus": "Modelado estadístico avanzado, regresión y técnicas de machine learning orientadas a decisiones.",
+        "reference": "Coursera · En curso"
       },
       {
-        "topic": "Despliegue reproducible de modelos",
-        "focus": "Empaquetado de pipelines con FastAPI, validación de esquemas y pruebas unitarias en Python.",
-        "reference": "Transición de notebook a servicio"
+        "topic": "Google Data Analytics Certificate",
+        "focus": "Ciclo completo de análisis de datos: limpieza, transformación, visualización y comunicación de hallazgos.",
+        "reference": "Coursera · Completado"
       }
     ]
   }
