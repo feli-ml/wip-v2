@@ -21,7 +21,7 @@ function ProjectCard({
   return (
     <article
       className={`group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-colors duration-150 hover:border-slate-300 ${
-        isWide ? 'lg:col-span-2 lg:grid lg:grid-cols-12' : 'col-span-1'
+        isWide ? 'lg:col-span-2 lg:grid lg:grid-cols-12 lg:min-h-0' : 'col-span-1'
       }`}
     >
       <button
