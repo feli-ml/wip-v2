@@ -7,7 +7,7 @@
     "year": "2026",
     "duration": "Proyecto personal",
     "featured": true,
-    "image": "/src/assets/images/fm-kiltros-0.jpeg",
+    "image": "./src/assets/images/fm-kiltros-0.jpeg",
     "imageAlt": "Aplicación web Identifica tu Kiltro para identificar razas de perros",
     "summary": "Aplicación web desplegada en Streamlit que permite subir la fotografía de un perro y estimar su raza utilizando una arquitectura MobileNet.",
     "problem": "Identificar razas o mezclas en perros de forma rápida desde el navegador suele requerir herramientas pesadas o flujos poco accesibles para usuarios finales.",
